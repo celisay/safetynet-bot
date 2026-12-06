@@ -1,18 +1,18 @@
 {
   "deals": {
-    "ETHUSDT": {
-      "symbol": "ETHUSDT",
-      "opened_at": "2026-12-02T03:35:27+00:00",
-      "qty": 0.021134990479628604,
-      "spent": 29.9888985825,
-      "avg_entry": 1418.9217928158243,
-      "last_fill_price": 1314.82,
-      "safety_orders_used": 4,
-      "next_so_deviation_pct": 5.762399999999998,
-      "next_so_usdt": 16.655625
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "opened_at": "2026-12-06T18:48:43+00:00",
+      "qty": 7.13115551727733e-05,
+      "spent": 3.2867100000000002,
+      "avg_entry": 46089.445,
+      "last_fill_price": 46089.445,
+      "safety_orders_used": 0,
+      "next_so_deviation_pct": 1.5,
+      "next_so_usdt": 3.29
     }
   },
-  "realized_pnl": -11.903593652873203,
+  "realized_pnl": -11.397645183117897,
   "closed_deals": [
     {
       "symbol": "ETHUSDT",
@@ -563,8 +563,18 @@
       "pnl": 0.10531206032525908,
       "reason": "take_profit",
       "safety_orders_used": 0
+    },
+    {
+      "symbol": "ETHUSDT",
+      "opened_at": "2026-12-02T03:35:27+00:00",
+      "closed_at": "2026-12-06T18:48:44+00:00",
+      "spent": 29.9888985825,
+      "proceeds": 30.494847052255306,
+      "pnl": 0.5059484697553067,
+      "reason": "take_profit",
+      "safety_orders_used": 4
     }
   ],
   "halted": false,
-  "paper_usdt": 957.6613131771305
+  "paper_usdt": 984.8661602293859
 }

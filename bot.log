@@ -19802,3 +19802,20 @@ Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ET
 Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
 2026-12-05 20:46:44,111 [INFO] NOTIFY: 🛟 SAFETY ORDER 4/4 ETHUSDT: bought 0.008435 @ 1314.8200. New avg 1418.9218
 2026-12-05 20:46:44,508 [INFO] Single tick complete (GitHub Actions mode). State saved.
+2026-12-06 02:01:46,112 [INFO] === CAPITAL RULES ===
+2026-12-06 02:01:46,112 [INFO] Total capital: 1000.00 USDT
+2026-12-06 02:01:46,112 [INFO] Per-deal budget: 30.00 USDT (3.0% of capital)
+2026-12-06 02:01:46,112 [INFO] Base order: 3.29 USDT, up to 4 safety orders
+2026-12-06 02:01:46,112 [INFO] Worst-case loss per deal: 3.60 USDT (0.36% of capital)
+2026-12-06 02:01:46,112 [INFO] Max total exposure: 6.0% of capital
+2026-12-06 02:01:46,238 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 02:01:46).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-06 02:01:46,323 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 02:01:46).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-06 02:01:46,394 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 02:01:46).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-06 02:01:46,446 [INFO] NOTIFY: 🟢 OPENED BTCUSDT deal: 0.000076 @ 43454.7550 (3.29 USDT)
+2026-12-06 02:01:46,928 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 02:01:46).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-06 02:01:47,001 [INFO] ETHUSDT px=1350.4800 avg=1418.9218 tp=1440.2056 sl=1248.6512 next_so=1239.0548 (SO 4/4)
+2026-12-06 02:01:47,001 [INFO] Single tick complete (GitHub Actions mode). State saved.

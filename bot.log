@@ -19855,3 +19855,20 @@ Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ET
 Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
 2026-12-06 18:48:44,175 [INFO] NOTIFY: ✅ CLOSED ETHUSDT (take_profit): PnL +0.51 USDT | Cumulative: -11.40 USDT
 2026-12-06 18:48:44,705 [INFO] Single tick complete (GitHub Actions mode). State saved.
+2026-12-07 00:54:27,650 [INFO] === CAPITAL RULES ===
+2026-12-07 00:54:27,650 [INFO] Total capital: 1000.00 USDT
+2026-12-07 00:54:27,650 [INFO] Per-deal budget: 30.00 USDT (3.0% of capital)
+2026-12-07 00:54:27,650 [INFO] Base order: 3.29 USDT, up to 4 safety orders
+2026-12-07 00:54:27,650 [INFO] Worst-case loss per deal: 3.60 USDT (0.36% of capital)
+2026-12-07 00:54:27,650 [INFO] Max total exposure: 6.0% of capital
+2026-12-07 00:54:27,784 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 00:54:27).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-07 00:54:27,887 [INFO] BTCUSDT px=46451.6350 avg=46089.4450 tp=46780.7867 sl=40558.7116 next_so=45398.1033 (SO 0/4)
+2026-12-07 00:54:27,898 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 00:54:27).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-07 00:54:27,949 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 00:54:27).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-07 00:54:28,068 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 00:54:28).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-07 00:54:28,109 [INFO] NOTIFY: 🟢 OPENED ETHUSDT deal: 0.002290 @ 1435.2250 (3.29 USDT)
+2026-12-07 00:54:28,612 [INFO] Single tick complete (GitHub Actions mode). State saved.

@@ -20010,3 +20010,19 @@ Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BT
 Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
 2026-12-11 01:04:08,305 [INFO] ETHUSDT px=1463.0950 avg=1482.1650 tp=1504.3975 sl=1304.3052 next_so=1459.9325 (SO 0/4)
 2026-12-11 01:04:08,305 [INFO] Single tick complete (GitHub Actions mode). State saved.
+2026-12-11 16:22:14,776 [INFO] === CAPITAL RULES ===
+2026-12-11 16:22:14,776 [INFO] Total capital: 1000.00 USDT
+2026-12-11 16:22:14,776 [INFO] Per-deal budget: 30.00 USDT (3.0% of capital)
+2026-12-11 16:22:14,776 [INFO] Base order: 3.29 USDT, up to 4 safety orders
+2026-12-11 16:22:14,776 [INFO] Worst-case loss per deal: 3.60 USDT (0.36% of capital)
+2026-12-11 16:22:14,776 [INFO] Max total exposure: 6.0% of capital
+2026-12-11 16:22:14,923 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 16:22:14).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-11 16:22:14,988 [INFO] BTCUSDT px=46764.0150 avg=47914.7904 tp=48633.5122 sl=42165.0155 next_so=46345.8649 (SO 1/4)
+2026-12-11 16:22:14,996 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 16:22:14).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-11 16:22:15,033 [INFO] ETHUSDT px=1443.5550 avg=1482.1650 tp=1504.3975 sl=1304.3052 next_so=1459.9325 (SO 0/4)
+2026-12-11 16:22:15,040 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 16:22:15).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-11 16:22:15,080 [INFO] NOTIFY: 🛟 SAFETY ORDER 1/4 ETHUSDT: bought 0.002277 @ 1443.5550. New avg 1462.6052
+2026-12-11 16:22:15,464 [INFO] Single tick complete (GitHub Actions mode). State saved.

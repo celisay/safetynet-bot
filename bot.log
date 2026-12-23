@@ -20585,3 +20585,24 @@ Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ET
 Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
 2026-12-22 23:26:15,239 [INFO] NOTIFY: ✅ CLOSED ETHUSDT (take_profit): PnL +0.26 USDT | Cumulative: -8.33 USDT
 2026-12-22 23:26:15,752 [INFO] Single tick complete (GitHub Actions mode). State saved.
+2026-12-23 03:29:55,086 [INFO] === CAPITAL RULES ===
+2026-12-23 03:29:55,086 [INFO] Total capital: 1000.00 USDT
+2026-12-23 03:29:55,086 [INFO] Per-deal budget: 30.00 USDT (3.0% of capital)
+2026-12-23 03:29:55,086 [INFO] Base order: 3.29 USDT, up to 4 safety orders
+2026-12-23 03:29:55,086 [INFO] Worst-case loss per deal: 3.60 USDT (0.36% of capital)
+2026-12-23 03:29:55,086 [INFO] Max total exposure: 6.0% of capital
+2026-12-23 03:29:55,152 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 03:29:55).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-23 03:29:55,225 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 03:29:55).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-23 03:29:55,267 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 03:29:55).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-23 03:29:55,317 [INFO] NOTIFY: 🟢 OPENED BTCUSDT deal: 0.000070 @ 46944.3100 (3.29 USDT)
+2026-12-23 03:29:55,805 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 03:29:55).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-23 03:29:55,845 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 03:29:55).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-23 03:29:55,886 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 03:29:55).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-23 03:29:55,928 [INFO] NOTIFY: 🟢 OPENED ETHUSDT deal: 0.002173 @ 1512.5600 (3.29 USDT)
+2026-12-23 03:29:56,410 [INFO] Single tick complete (GitHub Actions mode). State saved.

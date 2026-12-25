@@ -10,6 +10,17 @@
       "safety_orders_used": 1,
       "next_so_deviation_pct": 2.0999999999999996,
       "next_so_usdt": 4.9350000000000005
+    },
+    "BTCUSDT": {
+      "symbol": "BTCUSDT",
+      "opened_at": "2026-12-25T15:58:58+00:00",
+      "qty": 6.652531909467387e-05,
+      "spent": 3.2867100000000002,
+      "avg_entry": 49405.4,
+      "last_fill_price": 49405.4,
+      "safety_orders_used": 0,
+      "next_so_deviation_pct": 1.5,
+      "next_so_usdt": 3.29
     }
   },
   "realized_pnl": -8.037884611732132,
@@ -726,5 +737,5 @@
     }
   ],
   "halted": false,
-  "paper_usdt": 984.8257058007728
+  "paper_usdt": 981.5357058007728
 }

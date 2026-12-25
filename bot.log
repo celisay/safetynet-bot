@@ -20730,3 +20730,19 @@ Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BT
 Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
 2026-12-25 01:50:28,880 [INFO] ETHUSDT px=1565.7100 avg=1562.5906 tp=1586.0295 sl=1375.0797 next_so=1512.2711 (SO 1/4)
 2026-12-25 01:50:28,880 [INFO] Single tick complete (GitHub Actions mode). State saved.
+2026-12-25 08:32:06,587 [INFO] === CAPITAL RULES ===
+2026-12-25 08:32:06,587 [INFO] Total capital: 1000.00 USDT
+2026-12-25 08:32:06,588 [INFO] Per-deal budget: 30.00 USDT (3.0% of capital)
+2026-12-25 08:32:06,588 [INFO] Base order: 3.29 USDT, up to 4 safety orders
+2026-12-25 08:32:06,588 [INFO] Worst-case loss per deal: 3.60 USDT (0.36% of capital)
+2026-12-25 08:32:06,588 [INFO] Max total exposure: 6.0% of capital
+2026-12-25 08:32:06,734 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 08:32:06).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-25 08:32:06,803 [INFO] BTCUSDT px=49894.5700 avg=49111.2799 tp=49847.9491 sl=43217.9263 next_so=47420.1265 (SO 1/4)
+2026-12-25 08:32:06,813 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 08:32:06).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-25 08:32:06,858 [INFO] NOTIFY: ✅ CLOSED BTCUSDT (take_profit): PnL +0.10 USDT | Cumulative: -8.04 USDT
+2026-12-25 08:32:07,455 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 08:32:07).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-25 08:32:07,493 [INFO] ETHUSDT px=1585.0000 avg=1562.5906 tp=1586.0295 sl=1375.0797 next_so=1512.2711 (SO 1/4)
+2026-12-25 08:32:07,493 [INFO] Single tick complete (GitHub Actions mode). State saved.

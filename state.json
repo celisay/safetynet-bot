@@ -10,6 +10,17 @@
       "safety_orders_used": 0,
       "next_so_deviation_pct": 1.5,
       "next_so_usdt": 3.29
+    },
+    "ETHUSDT": {
+      "symbol": "ETHUSDT",
+      "opened_at": "2026-12-27T15:19:20+00:00",
+      "qty": 0.0020608916478555305,
+      "spent": 3.28671,
+      "avg_entry": 1594.8,
+      "last_fill_price": 1594.8,
+      "safety_orders_used": 0,
+      "next_so_deviation_pct": 1.5,
+      "next_so_usdt": 3.29
     }
   },
   "realized_pnl": -7.928890760721093,
@@ -736,5 +747,5 @@
     }
   ],
   "halted": false,
-  "paper_usdt": 988.2181196517838
+  "paper_usdt": 984.9281196517838
 }

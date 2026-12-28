@@ -3,13 +3,13 @@
     "ETHUSDT": {
       "symbol": "ETHUSDT",
       "opened_at": "2026-12-27T15:19:20+00:00",
-      "qty": 0.0020608916478555305,
-      "spent": 3.28671,
-      "avg_entry": 1594.8,
-      "last_fill_price": 1594.8,
-      "safety_orders_used": 0,
-      "next_so_deviation_pct": 1.5,
-      "next_so_usdt": 3.29
+      "qty": 0.004169717158747064,
+      "spent": 6.5734200000000005,
+      "avg_entry": 1576.4666402397452,
+      "last_fill_price": 1558.55,
+      "safety_orders_used": 1,
+      "next_so_deviation_pct": 2.0999999999999996,
+      "next_so_usdt": 4.9350000000000005
     },
     "BTCUSDT": {
       "symbol": "BTCUSDT",
@@ -757,5 +757,5 @@
     }
   ],
   "halted": false,
-  "paper_usdt": 984.9724470548763
+  "paper_usdt": 981.6824470548763
 }

@@ -14,13 +14,13 @@
     "BTCUSDT": {
       "symbol": "BTCUSDT",
       "opened_at": "2026-12-27T23:29:35+00:00",
-      "qty": 6.693063871147866e-05,
-      "spent": 3.2867100000000002,
-      "avg_entry": 49106.21,
-      "last_fill_price": 49106.21,
-      "safety_orders_used": 0,
-      "next_so_deviation_pct": 1.5,
-      "next_so_usdt": 3.29
+      "qty": 0.0001350047642432058,
+      "spent": 6.5734200000000005,
+      "avg_entry": 48690.28168634287,
+      "last_fill_price": 48281.34,
+      "safety_orders_used": 1,
+      "next_so_deviation_pct": 2.0999999999999996,
+      "next_so_usdt": 4.9350000000000005
     }
   },
   "realized_pnl": -7.881273357628689,
@@ -757,5 +757,5 @@
     }
   ],
   "halted": false,
-  "paper_usdt": 981.6824470548763
+  "paper_usdt": 978.3924470548764
 }

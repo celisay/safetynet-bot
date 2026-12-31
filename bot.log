@@ -21115,3 +21115,16 @@ Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ET
 Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
 2026-12-31 17:53:20,116 [INFO] NOTIFY: 🛟 SAFETY ORDER 1/4 ETHUSDT: bought 0.002081 @ 1579.1100. New avg 1604.7905
 2026-12-31 17:53:20,563 [INFO] Single tick complete (GitHub Actions mode). State saved.
+2026-12-31 23:07:26,782 [INFO] === CAPITAL RULES ===
+2026-12-31 23:07:26,783 [INFO] Total capital: 1000.00 USDT
+2026-12-31 23:07:26,783 [INFO] Per-deal budget: 30.00 USDT (3.0% of capital)
+2026-12-31 23:07:26,783 [INFO] Base order: 3.29 USDT, up to 4 safety orders
+2026-12-31 23:07:26,783 [INFO] Worst-case loss per deal: 3.60 USDT (0.36% of capital)
+2026-12-31 23:07:26,783 [INFO] Max total exposure: 6.0% of capital
+2026-12-31 23:07:26,947 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 23:07:26).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=BTCUSDT.); trying Coinbase
+2026-12-31 23:07:27,023 [INFO] BTCUSDT px=49386.4700 avg=50035.7735 tp=50786.3101 sl=44031.4807 next_so=48011.4816 (SO 1/4)
+2026-12-31 23:07:27,031 [WARNING] Bybit price failed (You have breached the ip rate limit or your ip is from the usa. (ErrCode: 403) (ErrTime: 23:07:27).
+Request → GET https://api.bybit.com/v5/market/tickers: category=spot&symbol=ETHUSDT.); trying Coinbase
+2026-12-31 23:07:27,075 [INFO] ETHUSDT px=1603.4700 avg=1604.7905 tp=1628.8623 sl=1412.2156 next_so=1545.9487 (SO 1/4)
+2026-12-31 23:07:27,076 [INFO] Single tick complete (GitHub Actions mode). State saved.
